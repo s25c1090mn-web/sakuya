@@ -10,7 +10,7 @@
 git clone https://github.com/s25c1090mn-web/sakuya.git
 cd sakuya
 ```
-このプログラムではNumPyを使用します。<br>
+このプログラムではNumPyを使用します。
 以下のコマンドでインストールしてください。
 
 ```bash
@@ -23,6 +23,6 @@ sudo apt install python3-numpy
 ```bash
 printf"1 2 3\n1 2 3\n1" | ./minimum-sqare-law
 ```
-printfの中身は左から順番にx座標の点,y座標の点,求めたい関数の次数です。<br>
-改行コード\nでx,y,次数それぞれを区切っています。<br>
+printfの中身は左から順番にx座標の点,y座標の点,求めたい関数の次数です。
+改行コード\nでx,y,次数それぞれを区切っています。
 今回の場合(1,1),(2,2),(3,3)から最小二乗法における1次関数の係数を求めています。
