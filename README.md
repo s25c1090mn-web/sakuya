@@ -1,4 +1,4 @@
-## minimum-sqare-law
+## Least-sqare-method
 このコマンドはx,yの2個以上の座標から最小値二乗法に基づく、n次関数の係数を決定するものです。
 2つ以上の座標を入力し、求めたい関数の次数nを入力することで求めることができます。
 ## 実行環境
@@ -21,7 +21,7 @@ sudo apt install python3-numpy
 ## 実行方法
 以下実行方法の例です。
 ```bash
-printf"1 2 3\n1 2 3\n1" | ./minimum-sqare-law
+printf"1 2 3\n1 2 3\n1" | ./lsm
 ```
 printfの中身は左から順番にx座標の点,y座標の点,求めたい関数の次数です。
 改行コード\nでx,y,次数それぞれを区切っています。
