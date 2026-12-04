@@ -7,10 +7,19 @@ i=0
 j=0
 k=0
 K="a,b,c,d,e,f,g"
-A = [list(map(float, line.split())) for line in sys.stdin]
-if len(A[0]) != len(A[1]):
- sys.exit(1)
+try:
+    A = [list(map(float, line.split())) for line in sys.stdin]
+except ValueError:
+    print("数字を入力してください", file=sys.stderr)
+    sys.exit(1)    
 if len(A) < 2:
+ print("xとyは2組以上入力してください", file=sys.stderr)
+ sys.exit(1)
+elif len(A[0]) != len(A[1]):
+ print("xとyの個数が一致しません", file=sys.stderr)
+ sys.exit(1)
+elif len(A) < 2 and len(A[0]) != len(A[1]):
+ print("xとyは2組以上,同数入力してください", file=sys.stderr)
  sys.exit(1)
 A[-1] = list(map(int, A[-1]))
 N = A[-1][0]
@@ -25,7 +34,11 @@ for j in range(N+1):
 for i in range(N+1):
   for j in range(len(A[0])):
    T[i]+=((A[0][j])**(N-i))*(A[1][j]) 
-C=np.linalg.solve(B, T)
+try:
+    C = np.linalg.solve(B, T)
+except np.linalg.LinAlgError:
+  print("計算できません", file=sys.stderr)
+  sys.exit(1)
 for i in range(N+1):
  if -10**(-5)<C[i]<10**(-5):
   C[i]=0
