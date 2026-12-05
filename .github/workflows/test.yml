@@ -12,6 +12,6 @@ jobs:
       - name: Install NumPy
         run: |
           sudo apt update
-          sudo apt install -y python3-numpy
+          sudo apt install -y python3-num
       - name: Run test
         run: bash -xv ./test.bash
