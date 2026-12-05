@@ -21,7 +21,7 @@ $ sudo apt install python3-numpy
 ## 実行方法
 以下実行方法とその結果の例です。
 ```bash
-$ printf "1 2 3\n1 2 3\n1"|./lsm
+$ echo -e "1 2 3\n1 2 3\n1"|./lsm
  1.0 0.0
 ```
 printfの中身は左から順番にx座標の点,y座標の点,求めたい関数の次数です。
