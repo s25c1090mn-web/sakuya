@@ -7,8 +7,8 @@
    - 3.10~3.14
 ## セットアップ
 ```bash
-$git clone https://github.com/s25c1090mn-web/sakuya.git
-$cd sakuya
+$ git clone https://github.com/s25c1090mn-web/sakuya.git
+$ cd sakuya
 ```
 このプログラムではNumPyを使用します。
 以下のコマンドでインストールしてください。
